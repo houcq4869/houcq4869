@@ -1,9 +1,9 @@
 ### Hi there 👋, welcome to my github.
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-671%20hrs%2035%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-671%20hrs%2039%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-127%20hrs%2024%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-127%20hrs%2025%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -25,38 +25,36 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Markdown                 47 mins             ███████░░░░░░░░░░░░░░░░░░   28.41 % 
-C                        41 mins             ██████░░░░░░░░░░░░░░░░░░░   24.66 % 
-C++                      39 mins             ██████░░░░░░░░░░░░░░░░░░░   23.84 % 
-Python                   12 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.61 % 
-Other                    12 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.35 % 
+Markdown                 44 mins             ██████████░░░░░░░░░░░░░░░   39.32 % 
+C                        40 mins             █████████░░░░░░░░░░░░░░░░   36.00 % 
+Python                   12 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.39 % 
+Other                    8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.53 % 
+CMake                    6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
 
 🔥 Editors: 
-VS Code                  1 hr 42 mins        ███████████████░░░░░░░░░░   61.18 % 
-Opencode Cli             1 hr 3 mins         █████████░░░░░░░░░░░░░░░░   37.95 % 
-OpenCode                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.87 % 
+Opencode Cli             1 hr 3 mins         ██████████████░░░░░░░░░░░   56.34 % 
+VS Code                  47 mins             ███████████░░░░░░░░░░░░░░   42.47 % 
+OpenCode                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.19 % 
 
 🐱‍💻 Projects: 
-lvgl-9.5.0               1 hr 31 mins        ██████████████░░░░░░░░░░░   55.03 % 
-graphic_2d               54 mins             ████████░░░░░░░░░░░░░░░░░   32.48 % 
-lvgl95-adaptation        12 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.66 % 
-oh_lts                   4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.44 % 
-Unknown Project          4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.40 % 
+lvgl-9.5.0               1 hr 32 mins        ████████████████████░░░░░   81.59 % 
+lvgl95-adaptation        16 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.86 % 
+Unknown Project          4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.55 % 
 
 💻 Operating System: 
-WSL                      2 hrs 46 mins       █████████████████████████   100.00 % 
+WSL                      1 hr 52 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 43 mins (61.83%)
+⏱ AI Coding Time: 1 hr 25 mins (75.94%)
 
-✍️ 1,083 lines written by AI, 6 lines written by hand (99.45% AI-written)
+✍️ 1,083 lines written by AI, 4 lines written by hand (99.63% AI-written)
 
-🔤 816,576 Input Tokens, 109,722 Output Tokens
+🔤 682,946 Input Tokens, 80,659 Output Tokens
 
-💵 $25.93 Estimated AI Cost This Week
+💵 $23.77 Estimated AI Cost This Week
 
 🧠 4 AI Sessions, 23 AI Prompts
 
@@ -64,12 +62,12 @@ GLM                      1,051 lines         ███████████�
 Opencode-Cli             32 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   02.95 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.45% of written lines came from AI
-📄 Detailed Prompter — average 602 characters per prompt
+🤖 AI-Driven — 99.63% of written lines came from AI
+📝 Concise Prompter — average 73 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 0.73% of changed lines were hand-edited
+🚀 High AI Trust — 0.64% of changed lines were hand-edited
 ```
 
 
- Last Updated on 02/12/2026 15:12:06 UTC
+ Last Updated on 03/12/2026 19:45:45 UTC
 <!--END_SECTION:waka-->
