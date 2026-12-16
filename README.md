@@ -25,51 +25,48 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-JSON                     1 hr 7 mins         ████████░░░░░░░░░░░░░░░░░   31.24 % 
-PowerShell               45 mins             █████░░░░░░░░░░░░░░░░░░░░   20.81 % 
-Markdown                 32 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.80 % 
-Batchfile                30 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
-Other                    18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.63 % 
+PowerShell               56 mins             ██████████░░░░░░░░░░░░░░░   39.65 % 
+JSON                     31 mins             ██████░░░░░░░░░░░░░░░░░░░   22.02 % 
+Batchfile                30 mins             █████░░░░░░░░░░░░░░░░░░░░   21.34 % 
+Markdown                 10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.39 % 
+Other                    8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.67 % 
 
 🔥 Editors: 
-Opencode Cli             2 hrs 35 mins       ██████████████████░░░░░░░   71.99 % 
-OpenCode                 1 hr                ███████░░░░░░░░░░░░░░░░░░   28.01 % 
+Opencode Cli             1 hr 49 mins        ███████████████████░░░░░░   76.40 % 
+OpenCode                 33 mins             ██████░░░░░░░░░░░░░░░░░░░   23.60 % 
 
 🐱‍💻 Projects: 
-houcq                    2 hrs 21 mins       ████████████████░░░░░░░░░   65.52 % 
-Unknown Project          48 mins             ██████░░░░░░░░░░░░░░░░░░░   22.31 % 
-cs336-assignment1        16 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.48 % 
-ielts                    7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.44 % 
-test                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
+houcq                    1 hr 47 mins        ███████████████████░░░░░░   75.39 % 
+Unknown Project          19 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.29 % 
+cs336-assignment1        16 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.32 % 
 
 💻 Operating System: 
-WSL                      3 hrs 28 mins       ████████████████████████░   96.43 % 
-Windows                  7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.57 % 
+WSL                      2 hrs 15 mins       ████████████████████████░   94.60 % 
+Windows                  7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.40 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 36 mins (100.0%)
+⏱ AI Coding Time: 2 hrs 23 mins (100.0%)
 
-✍️ 2,446 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 2,017 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 1,419,311 Input Tokens, 168,687 Output Tokens
+🔤 787,459 Input Tokens, 91,127 Output Tokens
 
-💵 $93.52 Estimated AI Cost This Week
+💵 $93.03 Estimated AI Cost This Week
 
-🧠 11 AI Sessions, 36 AI Prompts
+🧠 6 AI Sessions, 22 AI Prompts
 
-GLM                      2,434 lines         █████████████████████████   100.00 % 
-DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GLM                      2,013 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 201 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
+📝 Concise Prompter — average 246 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 15/12/2026 14:14:30 UTC
+ Last Updated on 16/12/2026 08:44:38 UTC
 <!--END_SECTION:waka-->
