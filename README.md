@@ -1,9 +1,9 @@
 ### Hi there 👋, welcome to my github.
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-675%20hrs%2054%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-676%20hrs%2022%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-133%20hrs%2034%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-134%20hrs%2026%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -25,50 +25,50 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    1 hr 31 mins        ███████████████░░░░░░░░░░   61.30 % 
-JavaScript               23 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.49 % 
-Bash                     13 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.01 % 
-Markdown                 11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.98 % 
-Python                   9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.16 % 
+Other                    1 hr 55 mins        ██████████████░░░░░░░░░░░   57.94 % 
+Python                   37 mins             █████░░░░░░░░░░░░░░░░░░░░   18.72 % 
+JavaScript               23 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.65 % 
+Bash                     13 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.84 % 
+Markdown                 9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.80 % 
 
 🔥 Editors: 
-OpenCode                 1 hr 16 mins        █████████████░░░░░░░░░░░░   50.83 % 
-Opencode Cli             1 hr 6 mins         ███████████░░░░░░░░░░░░░░   44.75 % 
-VS Code                  6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.42 % 
+OpenCode                 1 hr 16 mins        ██████████░░░░░░░░░░░░░░░   38.30 % 
+VS Code                  1 hr 5 mins         ████████░░░░░░░░░░░░░░░░░   33.05 % 
+Opencode Cli             57 mins             ███████░░░░░░░░░░░░░░░░░░   28.65 % 
 
 🐱‍💻 Projects: 
-test                     1 hr 11 mins        ████████████░░░░░░░░░░░░░   48.02 % 
-system_application_analys40 mins             ███████░░░░░░░░░░░░░░░░░░   26.84 % 
-booknote                 23 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.39 % 
-cs336-assignment1        11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.79 % 
-Unknown Project          2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.96 % 
+test                     1 hr 39 mins        █████████████░░░░░░░░░░░░   50.21 % 
+cs336-assignment1        1 hr 7 mins         █████████░░░░░░░░░░░░░░░░   34.07 % 
+booknote                 22 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.27 % 
+houcq                    5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.61 % 
+Unknown Project          3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.84 % 
 
 💻 Operating System: 
-WSL                      2 hrs 29 mins       █████████████████████████   100.00 % 
+WSL                      3 hrs 19 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 24 mins (96.36%)
+⏱ AI Coding Time: 2 hrs 47 mins (83.93%)
 
-✍️ 2,011 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 1,015 lines written by AI, 67 lines written by hand (93.81% AI-written)
 
-🔤 1,308,233 Input Tokens, 112,048 Output Tokens
+🔤 937,417 Input Tokens, 128,331 Output Tokens
 
-💵 $57.27 Estimated AI Cost This Week
+💵 $26.85 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 42 AI Prompts
+🧠 8 AI Sessions, 56 AI Prompts
 
-GLM                      1,782 lines         █████████████████████████   100.00 % 
+GLM                      1,019 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 207 characters per prompt
+🤖 AI-Driven — 93.81% of written lines came from AI
+📝 Concise Prompter — average 123 characters per prompt
 🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+🚀 High AI Trust — 6.09% of changed lines were hand-edited
 ```
 
 
- Last Updated on 23/12/2026 23:21:04 UTC
+ Last Updated on 24/12/2026 23:08:22 UTC
 <!--END_SECTION:waka-->
