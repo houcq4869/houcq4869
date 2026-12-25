@@ -25,50 +25,50 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    1 hr 55 mins        ██████████████░░░░░░░░░░░   57.94 % 
-Python                   37 mins             █████░░░░░░░░░░░░░░░░░░░░   18.72 % 
-JavaScript               23 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.65 % 
-Bash                     13 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.84 % 
-Markdown                 9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.80 % 
+Other                    56 mins             ███████████░░░░░░░░░░░░░░   44.51 % 
+Python                   37 mins             ███████░░░░░░░░░░░░░░░░░░   29.49 % 
+JavaScript               23 mins             █████░░░░░░░░░░░░░░░░░░░░   18.36 % 
+Markdown                 9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.57 % 
+Git Config               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
 
 🔥 Editors: 
-OpenCode                 1 hr 16 mins        ██████████░░░░░░░░░░░░░░░   38.30 % 
-VS Code                  1 hr 5 mins         ████████░░░░░░░░░░░░░░░░░   33.05 % 
-Opencode Cli             57 mins             ███████░░░░░░░░░░░░░░░░░░   28.65 % 
+VS Code                  1 hr 6 mins         █████████████░░░░░░░░░░░░   52.49 % 
+Opencode Cli             43 mins             █████████░░░░░░░░░░░░░░░░   34.54 % 
+OpenCode                 16 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.96 % 
 
 🐱‍💻 Projects: 
-test                     1 hr 39 mins        █████████████░░░░░░░░░░░░   50.21 % 
-cs336-assignment1        1 hr 7 mins         █████████░░░░░░░░░░░░░░░░   34.07 % 
-booknote                 22 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.27 % 
-houcq                    5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.61 % 
-Unknown Project          3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.84 % 
+cs336-assignment1        1 hr 8 mins         ██████████████░░░░░░░░░░░   54.09 % 
+test                     29 mins             ██████░░░░░░░░░░░░░░░░░░░   23.44 % 
+booknote                 22 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.76 % 
+houcq                    5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.12 % 
+Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 % 
 
 💻 Operating System: 
-WSL                      3 hrs 19 mins       █████████████████████████   100.00 % 
+WSL                      2 hrs 6 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 47 mins (83.93%)
+⏱ AI Coding Time: 1 hr 34 mins (74.69%)
 
-✍️ 1,015 lines written by AI, 67 lines written by hand (93.81% AI-written)
+✍️ 979 lines written by AI, 67 lines written by hand (93.59% AI-written)
 
-🔤 937,417 Input Tokens, 128,331 Output Tokens
+🔤 792,519 Input Tokens, 112,422 Output Tokens
 
-💵 $26.85 Estimated AI Cost This Week
+💵 $22.71 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 56 AI Prompts
+🧠 7 AI Sessions, 24 AI Prompts
 
-GLM                      1,019 lines         █████████████████████████   100.00 % 
+GLM                      986 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 93.81% of written lines came from AI
-📝 Concise Prompter — average 123 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 6.09% of changed lines were hand-edited
+🤖 AI-Driven — 93.59% of written lines came from AI
+📝 Concise Prompter — average 56 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🚀 High AI Trust — 6.38% of changed lines were hand-edited
 ```
 
 
- Last Updated on 24/12/2026 23:08:22 UTC
+ Last Updated on 25/12/2026 23:05:51 UTC
 <!--END_SECTION:waka-->
