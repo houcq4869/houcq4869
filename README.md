@@ -3,7 +3,7 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-676%20hrs%2046%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-135%20hrs%2030%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-135%20hrs%2042%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -25,50 +25,50 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    1 hr 30 mins        ██████████████░░░░░░░░░░░   56.76 % 
-Python                   1 hr 1 min          ██████████░░░░░░░░░░░░░░░   38.19 % 
-Markdown                 7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.99 % 
-Git Config               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
+Other                    1 hr 43 mins        █████████████████░░░░░░░░   66.52 % 
+Python                   51 mins             ████████░░░░░░░░░░░░░░░░░   33.48 % 
 
 🔥 Editors: 
-VS Code                  1 hr 6 mins         ██████████░░░░░░░░░░░░░░░   41.43 % 
-Opencode Cli             57 mins             █████████░░░░░░░░░░░░░░░░   36.16 % 
-OpenCode                 35 mins             ██████░░░░░░░░░░░░░░░░░░░   22.41 % 
+Opencode Cli             1 hr 1 min          ██████████░░░░░░░░░░░░░░░   39.81 % 
+VS Code                  54 mins             █████████░░░░░░░░░░░░░░░░   34.86 % 
+OpenCode                 34 mins             ██████░░░░░░░░░░░░░░░░░░░   22.37 % 
+Opencode Acp             4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.95 % 
 
 🐱‍💻 Projects: 
-cs336-assignment1        1 hr 8 mins         ███████████░░░░░░░░░░░░░░   42.69 % 
-preparation              49 mins             ████████░░░░░░░░░░░░░░░░░   30.79 % 
-test                     28 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.52 % 
-主题班会课件                   9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.97 % 
-Unknown Project          4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.04 % 
+cs336-assignment1        51 mins             ████████░░░░░░░░░░░░░░░░░   32.91 % 
+preparation              49 mins             ████████░░░░░░░░░░░░░░░░░   31.78 % 
+test                     30 mins             █████░░░░░░░░░░░░░░░░░░░░   19.68 % 
+主题班会课件                   9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.16 % 
+houcq                    8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.48 % 
 
 💻 Operating System: 
-WSL                      2 hrs 40 mins       █████████████████████████   100.00 % 
+WSL                      2 hrs 35 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 8 mins (80.03%)
+⏱ AI Coding Time: 2 hrs 8 mins (82.89%)
 
-✍️ 1,168 lines written by AI, 67 lines written by hand (94.57% AI-written)
+✍️ 1,168 lines written by AI, 66 lines written by hand (94.65% AI-written)
 
-🔤 1,016,935 Input Tokens, 119,852 Output Tokens
+🔤 964,777 Input Tokens, 108,478 Output Tokens
 
-💵 $22.80 Estimated AI Cost This Week
+💵 $22.37 Estimated AI Cost This Week
 
-🧠 10 AI Sessions, 39 AI Prompts
+🧠 14 AI Sessions, 47 AI Prompts
 
 GLM                      1,171 lines         █████████████████████████   100.00 % 
 K                        0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 94.57% of written lines came from AI
-📝 Concise Prompter — average 139 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 5.49% of changed lines were hand-edited
+🤖 AI-Driven — 94.65% of written lines came from AI
+📝 Concise Prompter — average 277 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🚀 High AI Trust — 5.41% of changed lines were hand-edited
 ```
 
 
- Last Updated on 29/12/2026 23:49:32 UTC
+ Last Updated on 30/12/2026 23:51:56 UTC
 <!--END_SECTION:waka-->
