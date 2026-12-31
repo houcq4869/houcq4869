@@ -25,50 +25,50 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    1 hr 43 mins        █████████████████░░░░░░░░   66.52 % 
-Python                   51 mins             ████████░░░░░░░░░░░░░░░░░   33.48 % 
+Other                    52 mins             █████████████████░░░░░░░░   68.80 % 
+Python                   23 mins             ████████░░░░░░░░░░░░░░░░░   31.20 % 
 
 🔥 Editors: 
-Opencode Cli             1 hr 1 min          ██████████░░░░░░░░░░░░░░░   39.81 % 
-VS Code                  54 mins             █████████░░░░░░░░░░░░░░░░   34.86 % 
-OpenCode                 34 mins             ██████░░░░░░░░░░░░░░░░░░░   22.37 % 
-Opencode Acp             4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.95 % 
+Opencode Cli             48 mins             ████████████████░░░░░░░░░   63.45 % 
+OpenCode                 22 mins             ███████░░░░░░░░░░░░░░░░░░   29.87 % 
+Opencode Acp             4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.99 % 
+VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.70 % 
 
 🐱‍💻 Projects: 
-cs336-assignment1        51 mins             ████████░░░░░░░░░░░░░░░░░   32.91 % 
-preparation              49 mins             ████████░░░░░░░░░░░░░░░░░   31.78 % 
-test                     30 mins             █████░░░░░░░░░░░░░░░░░░░░   19.68 % 
-主题班会课件                   9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.16 % 
-houcq                    8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.48 % 
+preparation              49 mins             ████████████████░░░░░░░░░   64.38 % 
+主题班会课件                   9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.49 % 
+houcq                    8 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.10 % 
+Unknown Project          4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.35 % 
+test                     2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.23 % 
 
 💻 Operating System: 
-WSL                      2 hrs 35 mins       █████████████████████████   100.00 % 
+WSL                      1 hr 16 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 8 mins (82.89%)
+⏱ AI Coding Time: 1 hr 16 mins (100.0%)
 
-✍️ 1,168 lines written by AI, 66 lines written by hand (94.65% AI-written)
+✍️ 1,168 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 964,777 Input Tokens, 108,478 Output Tokens
+🔤 830,485 Input Tokens, 88,596 Output Tokens
 
-💵 $22.37 Estimated AI Cost This Week
+💵 $20.71 Estimated AI Cost This Week
 
-🧠 14 AI Sessions, 47 AI Prompts
+🧠 12 AI Sessions, 34 AI Prompts
 
 GLM                      1,171 lines         █████████████████████████   100.00 % 
 K                        0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 94.65% of written lines came from AI
-📝 Concise Prompter — average 277 characters per prompt
+🤖 AI-Driven — 100.0% of written lines came from AI
+📝 Concise Prompter — average 356 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 5.41% of changed lines were hand-edited
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 30/12/2026 23:51:56 UTC
+ Last Updated on 31/12/2026 23:47:46 UTC
 <!--END_SECTION:waka-->
